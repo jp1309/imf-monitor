@@ -2,7 +2,11 @@
 
 Visor de las proyecciones macroeconómicas del FMI y su comparación con la historia revisada de cada país.
 
-**[Abrir el visor](https://jp1309.github.io/imf-monitor/)** · [Ecuador](https://jp1309.github.io/imf-monitor/?pais=ecuador) · [Argentina](https://jp1309.github.io/imf-monitor/?pais=argentina) · [Chad](https://jp1309.github.io/imf-monitor/?pais=chad)
+**[Abrir el visor](https://jp1309.github.io/imf-monitor/)**
+
+- **América Latina** · Ecuador, Argentina, Honduras y El Salvador.
+- **África y Medio Oriente** · Chad, Egipto, Etiopía y República Democrática del Congo.
+- **Europa, Asia y Oceanía** · Armenia, Pakistán y Papúa Nueva Guinea.
 
 Cada línea comienza en el primer año proyectado de su edición. El enlace compartido conserva el país, el indicador y las ediciones visibles. La tabla del visor se puede exportar a CSV y el gráfico a PNG.
 
@@ -12,7 +16,9 @@ El [catálogo](data/catalog.json) registra los países, las equivalencias entre 
 
 Los repositorios de [Ecuador](https://github.com/jp1309/imf) y [Argentina](https://github.com/jp1309/imf-argentina) documentan cómo se preparan y validan las series. El monitor publica copias versionadas de esos datos. Los valores históricos incluyen estimaciones del FMI que pueden revisarse en informes posteriores.
 
-Los datos de Chad se preparan en este repositorio. La [transcripción](data/chad/table1.json) contiene las columnas vigentes de la Tabla 1 de ocho informes. Su [manifiesto](data/chad/source_manifest.json) registra la página, los años y el SHA-256 del PDF oficial. El histórico cubre 2017–2024 y las proyecciones llegan a 2030.
+Los demás países se preparan en este repositorio. Cada `table1.json` contiene las columnas vigentes de las tablas de indicadores del FMI y su manifiesto indica el informe, las páginas y el SHA-256 de cada PDF consultado. Pakistán usa la tabla del marco macroeconómico de mediano plazo. La edición de octubre de 2026 de El Salvador usa los indicadores publicados en el comunicado del Directorio.
+
+Egipto, Etiopía y Pakistán muestran años fiscales en el gráfico, la tabla y el CSV. Los datos JSON usan el año de cierre como clave. Por ejemplo, `2026` representa el período 2025/26.
 
 ## Actualizar o incorporar un país
 
@@ -26,7 +32,7 @@ El importador toma los archivos de `HEAD` y actualiza la referencia del catálog
 
 Para incorporar un país, agrega una entrada al catálogo y coloca su base y manifiesto en `data/<país>/`. En `indicators` registra solo las equivalencias que permiten conservar la selección al cambiar de país. Si los datos y las descargas ya están versionados en otro repositorio, puedes usar el mismo importador.
 
-Si actualizas la transcripción y el manifiesto de Chad, ejecuta `python scripts/build_country.py chad` para regenerar su base.
+Si actualizas una transcripción y su manifiesto, regenera la base con el identificador del país. Por ejemplo, `python scripts/build_country.py honduras`.
 
 ## Validación y publicación
 

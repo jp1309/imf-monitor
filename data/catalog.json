@@ -4,7 +4,15 @@
   "defaultIndicator": "pib-real",
   "palette": {
     "latest": "#c81e1e",
-    "previous": ["#a21caf", "#475569", "#0e7490", "#7c3aed", "#15803d", "#b45309", "#2563eb"]
+    "previous": [
+      "#a21caf",
+      "#475569",
+      "#0e7490",
+      "#7c3aed",
+      "#15803d",
+      "#b45309",
+      "#2563eb"
+    ]
   },
   "countries": [
     {
@@ -45,6 +53,30 @@
       }
     },
     {
+      "id": "honduras",
+      "label": "Honduras",
+      "locale": "es-HN",
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "El saldo fiscal y la deuda bruta corresponden al sector público no financiero.",
+      "imports": {}
+    },
+    {
+      "id": "el-salvador",
+      "label": "El Salvador",
+      "locale": "es-SV",
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "El saldo fiscal y la deuda bruta corresponden al sector público no financiero. La deuda incluye bonos previsionales CIP-A.",
+      "imports": {}
+    },
+    {
       "id": "chad",
       "label": "Chad",
       "locale": "es",
@@ -54,6 +86,81 @@
         "inflacion-promedio": "Inflación promedio"
       },
       "note": "El saldo fiscal incluye donaciones y se expresa en porcentaje del PIB no petrolero. El PIB nominal se publica en francos CFA de África Central (XAF). Los informes incorporan revisiones de las cuentas nacionales.",
+      "imports": {}
+    },
+    {
+      "id": "egipto",
+      "label": "Egipto",
+      "locale": "es",
+      "fiscalYears": true,
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "El año fiscal termina el 30 de junio. El saldo fiscal corresponde al sector presupuestario y la deuda bruta al gobierno general. La contabilización de intereses devengados cambia entre ejercicios según el informe.",
+      "imports": {}
+    },
+    {
+      "id": "etiopia",
+      "label": "Etiopía",
+      "locale": "es",
+      "fiscalYears": true,
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "El año fiscal termina el 7 de julio. El crecimiento real se mide al costo de los factores. El saldo fiscal se mide en base caja e incluye donaciones.",
+      "imports": {}
+    },
+    {
+      "id": "republica-democratica-del-congo",
+      "label": "República Democrática del Congo",
+      "locale": "es",
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "La cuenta corriente incluye transferencias. El saldo fiscal corresponde al gobierno central y excluye el pago de atrasos.",
+      "imports": {}
+    },
+    {
+      "id": "pakistan",
+      "label": "Pakistán",
+      "locale": "es",
+      "fiscalYears": true,
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "El año fiscal termina el 30 de junio. El crecimiento real se mide al costo de los factores. El saldo fiscal incluye donaciones y la deuda del gobierno general incluye al FMI.",
+      "imports": {}
+    },
+    {
+      "id": "papua-nueva-guinea",
+      "label": "Papúa Nueva Guinea",
+      "locale": "es",
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "La cuenta corriente incluye donaciones. El saldo fiscal corresponde al préstamo neto o endeudamiento neto y la deuda es bruta.",
+      "imports": {}
+    },
+    {
+      "id": "armenia",
+      "label": "Armenia",
+      "locale": "es",
+      "indicators": {
+        "pib-real": "PIB real",
+        "inflacion-promedio": "Inflación promedio",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "El saldo fiscal corresponde al gobierno central en base caja. La cobertura de la deuda del gobierno central se describe en cada edición.",
       "imports": {}
     }
   ]

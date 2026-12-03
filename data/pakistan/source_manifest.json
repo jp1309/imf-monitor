@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "canonicalData": "forecasts.json",
+  "table": "Tabla 2 del marco macroeconómico de mediano plazo.",
+  "sources": [
+    {
+      "vintage": "Oct-2024",
+      "report": "IMF Country Report No. 24/310",
+      "publicationDate": "2024-10",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1pakea2024003-print-pdf.pdf",
+      "pages": [
+        45
+      ],
+      "sha256": "ccfc62d7fa02fafe742f7aa93018053192ad6bbeb1ae3d6fbb65ad941d4aa988",
+      "actualYears": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "May-2025",
+      "report": "IMF Country Report No. 25/109",
+      "publicationDate": "2025-05",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1pakea2025001-print-pdf.pdf",
+      "pages": [
+        41
+      ],
+      "sha256": "ecf7001bb50ac133f47908b47205a7f721cd5e59f16eddd5e5258dbd2cee67b0",
+      "actualYears": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Dic-2025",
+      "report": "IMF Country Report No. 25/332",
+      "publicationDate": "2025-12",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1pakea2025002-source-pdf.pdf",
+      "pages": [
+        36
+      ],
+      "sha256": "ce613762816904f8f82a41128d8b62f56f74deb9fdab90bd02d7c37cf873424c",
+      "actualYears": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "forecastYears": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "May-2026",
+      "report": "IMF Country Report No. 26/101",
+      "publicationDate": "2026-05",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1pakea2026001.pdf",
+      "pages": [
+        37
+      ],
+      "sha256": "b2d6a88ad386fd169a4683e920b5d596f5985df271732b2ccfe2dcf5b3458cce",
+      "actualYears": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "forecastYears": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    }
+  ]
+}

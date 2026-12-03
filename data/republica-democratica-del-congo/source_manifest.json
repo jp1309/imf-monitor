@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "canonicalData": "forecasts.json",
+  "table": "Tabla 1 de los informes de país.",
+  "sources": [
+    {
+      "vintage": "Ene-2025",
+      "report": "IMF Country Report No. 25/23",
+      "publicationDate": "2025-01",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1codea2025001-print-pdf.pdf",
+      "pages": [
+        43
+      ],
+      "sha256": "9db0069cc10d9ce3286790c7c480da1636b6deae363fb06995b042ecb4cef4f2",
+      "actualYears": [
+        2022
+      ],
+      "forecastYears": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Jul-2025",
+      "report": "IMF Country Report No. 25/195",
+      "publicationDate": "2025-07",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1codea2025002-source-pdf.pdf",
+      "pages": [
+        37
+      ],
+      "sha256": "be572c8678d15dea03db16619245f52d0b701ed683ec93f11f892a0f99c2ab3d",
+      "actualYears": [
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Ene-2026",
+      "report": "IMF Country Report No. 26/2",
+      "publicationDate": "2026-01",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1codea2026001-source-pdf.pdf",
+      "pages": [
+        35
+      ],
+      "sha256": "955434c1997fbca2ae8c601037009a0f4f2975effb3c0624383b094bd2aa0d19",
+      "actualYears": [
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Sep-2026",
+      "report": "IMF Country Report No. 26/246",
+      "publicationDate": "2026-09",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1codea2026002.pdf",
+      "pages": [
+        42
+      ],
+      "sha256": "f70dc1ee7d8ef6b6ad99adf317cffa64e027ef9477ee9b3680f84f94b1d7e834",
+      "actualYears": [
+        2024,
+        2025
+      ],
+      "forecastYears": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    }
+  ]
+}

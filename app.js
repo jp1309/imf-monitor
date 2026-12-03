@@ -184,7 +184,7 @@ function updateCountryView() {
     button.setAttribute("aria-pressed", String(button.dataset.country === country.id));
   }
   elements.releaseReport.textContent = data.meta.latestReport;
-  elements.releaseDate.textContent = formatMonth(data.meta.updatedAt) + " · histórico hasta " + data.meta.actualThrough;
+  elements.releaseDate.textContent = formatMonth(data.meta.updatedAt) + " · histórico hasta " + formatPeriod(data.meta.actualThrough);
   elements.releaseInfo.hidden = false;
   elements.methodologyText.textContent = data.meta.actualMethodology || "";
   elements.countryNote.textContent = country.note || "";
@@ -336,16 +336,16 @@ function renderChart(actualSeries, years) {
   if (actualYear !== null && years.at(-1) > actualYear) {
     annotations.forecastZone = {
       type: "box",
-      xMin: String(actualYear),
-      xMax: String(years.at(-1)),
+      xMin: formatPeriod(actualYear),
+      xMax: formatPeriod(years.at(-1)),
       backgroundColor: "rgba(23, 93, 141, 0.065)",
       borderWidth: 0,
       drawTime: "beforeDatasetsDraw",
     };
     annotations.lastActual = {
       type: "line",
-      xMin: String(actualYear),
-      xMax: String(actualYear),
+      xMin: formatPeriod(actualYear),
+      xMax: formatPeriod(actualYear),
       borderColor: "rgba(63, 82, 100, 0.72)",
       borderWidth: 1,
       borderDash: [4, 4],
@@ -355,7 +355,7 @@ function renderChart(actualSeries, years) {
   const meta = getVariableMeta();
   state.chart = new Chart(elements.mainChart.getContext("2d"), {
     type: "line",
-    data: { labels: years.map(String), datasets },
+    data: { labels: years.map(formatPeriod), datasets },
     options: {
       responsive: true,
       maintainAspectRatio: false,
@@ -378,7 +378,7 @@ function renderChart(actualSeries, years) {
           filter: (context) => context.raw !== null && context.raw !== undefined,
           callbacks: {
             label: (context) => {
-              const bounds = context.dataset.publishedRanges?.[context.label];
+              const bounds = context.dataset.publishedRanges?.[years[context.dataIndex]];
               const value = bounds ? formatRange(bounds, meta) : formatValue(context.raw, meta);
               return `  ${context.dataset.label}: ${value}`;
             },
@@ -399,7 +399,7 @@ function renderDataTable(actualSeries, years) {
   const table = document.createElement("table");
   const head = document.createElement("thead");
   const headerRow = document.createElement("tr");
-  ["Serie", ...years].forEach((label) => {
+  ["Serie", ...years.map(formatPeriod)].forEach((label) => {
     const th = document.createElement("th");
     th.textContent = label;
     headerRow.append(th);
@@ -480,7 +480,7 @@ function renderSources() {
     title.textContent = source.report;
     const subtitle = document.createElement("span");
     subtitle.textContent = source.vintage
-      ? [source.vintage, pages.length ? `pág. PDF ${pages.join("–")}` : ""].filter(Boolean).join(" · ")
+      ? [source.vintage, pages.length ? `pág. PDF ${pages.join("–")}` : source.section].filter(Boolean).join(" · ")
       : source.columnNote || source.publicationDate;
     link.append(title, subtitle);
     fragment.append(link);
@@ -512,6 +512,10 @@ function formatCompact(value, meta = getVariableMeta()) {
   return Number(value).toLocaleString(state.country.locale, { maximumFractionDigits: decimals });
 }
 
+function formatPeriod(year) {
+  return state.country.fiscalYears ? `${year - 1}/${String(year).slice(-2)}` : String(year);
+}
+
 function formatMonth(isoDate) {
   if (!isoDate) return "fecha no disponible";
   const date = new Date(`${isoDate.slice(0, 7)}-01T00:00:00Z`);
@@ -530,7 +534,7 @@ function downloadPng() {
 
 function downloadCsv() {
   const years = collectYears(state.data.actual[state.currentVariable]);
-  const rows = [["Serie", ...years]];
+  const rows = [["Serie", ...years.map(formatPeriod)]];
   rows.push([state.data.meta.actualLabel || "Histórico / estimado", ...years.map((year) => state.data.actual[state.currentVariable][year] ?? "")]);
   Object.entries(state.data.vintages).forEach(([name, vintage]) => {
     if (!state.activeVintages.has(name)) return;

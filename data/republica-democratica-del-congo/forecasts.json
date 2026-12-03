@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "country": "República Democrática del Congo",
+    "updatedAt": "2026-09",
+    "latestReport": "IMF Country Report No. 26/246",
+    "latestVintage": "Sep-2026",
+    "actualThrough": 2025,
+    "actualLabel": "Histórico / estimado",
+    "actualMethodology": "El histórico usa la cifra observada, preliminar o estimada más reciente de las ediciones seleccionadas. Cada pronóstico conserva las columnas vigentes de su edición.",
+    "actualSourceByYear": {
+      "PIB real": {
+        "2022": {
+          "source": "Ene-2025",
+          "page": 43
+        },
+        "2023": {
+          "source": "Ene-2026",
+          "page": 35
+        },
+        "2024": {
+          "source": "Sep-2026",
+          "page": 42
+        },
+        "2025": {
+          "source": "Sep-2026",
+          "page": 42
+        }
+      },
+      "Inflación promedio": {
+        "2022": {
+          "source": "Ene-2025",
+          "page": 43
+        },
+        "2023": {
+          "source": "Ene-2026",
+          "page": 35
+        },
+        "2024": {
+          "source": "Sep-2026",
+          "page": 42
+        },
+        "2025": {
+          "source": "Sep-2026",
+          "page": 42
+        }
+      },
+      "Cuenta corriente": {
+        "2022": {
+          "source": "Ene-2025",
+          "page": 43
+        },
+        "2023": {
+          "source": "Ene-2026",
+          "page": 35
+        },
+        "2024": {
+          "source": "Sep-2026",
+          "page": 42
+        },
+        "2025": {
+          "source": "Sep-2026",
+          "page": 42
+        }
+      },
+      "Balance fiscal global": {
+        "2022": {
+          "source": "Ene-2025",
+          "page": 43
+        },
+        "2023": {
+          "source": "Ene-2026",
+          "page": 35
+        },
+        "2024": {
+          "source": "Sep-2026",
+          "page": 42
+        },
+        "2025": {
+          "source": "Sep-2026",
+          "page": 42
+        }
+      },
+      "Deuda pública": {
+        "2022": {
+          "source": "Ene-2025",
+          "page": 43
+        },
+        "2023": {
+          "source": "Ene-2026",
+          "page": 35
+        },
+        "2024": {
+          "source": "Sep-2026",
+          "page": 42
+        },
+        "2025": {
+          "source": "Sep-2026",
+          "page": 42
+        }
+      },
+      "Reservas internacionales brutas": {
+        "2022": {
+          "source": "Ene-2025",
+          "page": 43
+        },
+        "2023": {
+          "source": "Ene-2026",
+          "page": 35
+        },
+        "2024": {
+          "source": "Sep-2026",
+          "page": 42
+        },
+        "2025": {
+          "source": "Sep-2026",
+          "page": 42
+        }
+      }
+    },
+    "variables": {
+      "PIB real": {
+        "label": "PIB real",
+        "unit": "% de variación anual",
+        "decimals": 1
+      },
+      "Inflación promedio": {
+        "label": "Inflación promedio",
+        "unit": "% de variación anual",
+        "decimals": 1
+      },
+      "Cuenta corriente": {
+        "label": "Cuenta corriente",
+        "unit": "% del PIB",
+        "decimals": 1
+      },
+      "Balance fiscal global": {
+        "label": "Balance fiscal global",
+        "unit": "% del PIB",
+        "decimals": 1
+      },
+      "Deuda pública": {
+        "label": "Deuda pública",
+        "unit": "% del PIB",
+        "decimals": 1
+      },
+      "Reservas internacionales brutas": {
+        "label": "Reservas internacionales brutas",
+        "unit": "millones de USD",
+        "decimals": 0
+      }
+    }
+  },
+  "actual": {
+    "PIB real": {
+      "2022": 9.2,
+      "2023": 8.5,
+      "2024": 6.1,
+      "2025": 5.7
+    },
+    "Inflación promedio": {
+      "2022": 9.3,
+      "2023": 19.9,
+      "2024": 17.7,
+      "2025": 7.4
+    },
+    "Cuenta corriente": {
+      "2022": -4.9,
+      "2023": -5.3,
+      "2024": -4.2,
+      "2025": -3.7
+    },
+    "Balance fiscal global": {
+      "2022": -2.0,
+      "2023": -1.6,
+      "2024": -2.1,
+      "2025": -2.6
+    },
+    "Deuda pública": {
+      "2022": 21.6,
+      "2023": 18.1,
+      "2024": 24.0,
+      "2025": 17.8
+    },
+    "Reservas internacionales brutas": {
+      "2022": 4565.0,
+      "2023": 5421.0,
+      "2024": 6694.0,
+      "2025": 8290.0
+    }
+  },
+  "vintages": {
+    "Ene-2025": {
+      "publicationDate": "2025-01",
+      "projStart": 2023,
+      "data": {
+        "PIB real": {
+          "2023": 8.5,
+          "2024": 6.0,
+          "2025": 5.4,
+          "2026": 5.1,
+          "2027": 5.3,
+          "2028": 5.5,
+          "2029": 5.4
+        },
+        "Inflación promedio": {
+          "2023": 19.9,
+          "2024": 17.7,
+          "2025": 8.9,
+          "2026": 7.3,
+          "2027": 7.0,
+          "2028": 7.0,
+          "2029": 7.0
+        },
+        "Cuenta corriente": {
+          "2023": -6.2,
+          "2024": -5.1,
+          "2025": -2.8,
+          "2026": -2.4,
+          "2027": -2.8,
+          "2028": -3.3,
+          "2029": -3.9
+        },
+        "Balance fiscal global": {
+          "2023": -2.2,
+          "2024": -1.8,
+          "2025": -2.4,
+          "2026": -2.3,
+          "2027": -2.3,
+          "2028": -2.1,
+          "2029": -2.1
+        },
+        "Deuda pública": {
+          "2023": 23.9,
+          "2024": 20.4,
+          "2025": 20.9,
+          "2026": 21.1,
+          "2027": 21.5,
+          "2028": 21.0,
+          "2029": 20.4
+        },
+        "Reservas internacionales brutas": {
+          "2023": 5421.0,
+          "2024": 6757.0,
+          "2025": 8278.0,
+          "2026": 9844.0,
+          "2027": 11179.0,
+          "2028": 12330.0,
+          "2029": 13284.0
+        }
+      }
+    },
+    "Jul-2025": {
+      "publicationDate": "2025-07",
+      "projStart": 2025,
+      "data": {
+        "PIB real": {
+          "2025": 5.3,
+          "2026": 5.3,
+          "2027": 5.4,
+          "2028": 5.4,
+          "2029": 5.4,
+          "2030": 5.4
+        },
+        "Inflación promedio": {
+          "2025": 8.8,
+          "2026": 7.1,
+          "2027": 7.0,
+          "2028": 7.0,
+          "2029": 7.0,
+          "2030": 7.0
+        },
+        "Cuenta corriente": {
+          "2025": -3.2,
+          "2026": -2.4,
+          "2027": -2.8,
+          "2028": -3.2,
+          "2029": -3.6,
+          "2030": -4.2
+        },
+        "Balance fiscal global": {
+          "2025": -2.7,
+          "2026": -2.3,
+          "2027": -2.2,
+          "2028": -2.1,
+          "2029": -2.3,
+          "2030": -2.0
+        },
+        "Deuda pública": {
+          "2025": 23.2,
+          "2026": 23.5,
+          "2027": 23.7,
+          "2028": 23.4,
+          "2029": 22.8,
+          "2030": 22.2
+        },
+        "Reservas internacionales brutas": {
+          "2025": 8370.0,
+          "2026": 9826.0,
+          "2027": 11204.0,
+          "2028": 12453.0,
+          "2029": 13651.0,
+          "2030": 14462.0
+        }
+      }
+    },
+    "Ene-2026": {
+      "publicationDate": "2026-01",
+      "projStart": 2025,
+      "data": {
+        "PIB real": {
+          "2025": 5.6,
+          "2026": 5.3,
+          "2027": 5.5,
+          "2028": 5.5,
+          "2029": 5.5,
+          "2030": 5.5
+        },
+        "Inflación promedio": {
+          "2025": 7.7,
+          "2026": 4.4,
+          "2027": 6.4,
+          "2028": 7.0,
+          "2029": 7.0,
+          "2030": 7.0
+        },
+        "Cuenta corriente": {
+          "2025": -3.6,
+          "2026": -2.2,
+          "2027": -2.6,
+          "2028": -2.8,
+          "2029": -3.3,
+          "2030": -3.7
+        },
+        "Balance fiscal global": {
+          "2025": -2.4,
+          "2026": -2.8,
+          "2027": -2.1,
+          "2028": -2.0,
+          "2029": -2.1,
+          "2030": -1.9
+        },
+        "Deuda pública": {
+          "2025": 18.1,
+          "2026": 20.5,
+          "2027": 20.9,
+          "2028": 20.4,
+          "2029": 20.2,
+          "2030": 19.6
+        },
+        "Reservas internacionales brutas": {
+          "2025": 8291.0,
+          "2026": 9880.0,
+          "2027": 11368.0,
+          "2028": 12656.0,
+          "2029": 13786.0,
+          "2030": 14317.0
+        }
+      }
+    },
+    "Sep-2026": {
+      "publicationDate": "2026-09",
+      "projStart": 2026,
+      "data": {
+        "PIB real": {
+          "2026": 5.6,
+          "2027": 5.5,
+          "2028": 5.5,
+          "2029": 5.5,
+          "2030": 5.5,
+          "2031": 5.5
+        },
+        "Inflación promedio": {
+          "2026": 3.5,
+          "2027": 6.4,
+          "2028": 7.0,
+          "2029": 7.0,
+          "2030": 7.0,
+          "2031": 7.0
+        },
+        "Cuenta corriente": {
+          "2026": -1.9,
+          "2027": -1.4,
+          "2028": -1.2,
+          "2029": -1.1,
+          "2030": -1.4,
+          "2031": -1.9
+        },
+        "Balance fiscal global": {
+          "2026": -2.8,
+          "2027": -2.8,
+          "2028": -2.2,
+          "2029": -2.3,
+          "2030": -2.0,
+          "2031": -1.8
+        },
+        "Deuda pública": {
+          "2026": 19.1,
+          "2027": 20.0,
+          "2028": 19.7,
+          "2029": 19.7,
+          "2030": 19.4,
+          "2031": 18.9
+        },
+        "Reservas internacionales brutas": {
+          "2026": 10098.0,
+          "2027": 11750.0,
+          "2028": 13365.0,
+          "2029": 14908.0,
+          "2030": 16149.0,
+          "2031": 17277.0
+        }
+      }
+    }
+  }
+}

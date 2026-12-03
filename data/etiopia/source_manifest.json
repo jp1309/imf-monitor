@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "canonicalData": "forecasts.json",
+  "table": "Tabla 1 de los informes de país.",
+  "sources": [
+    {
+      "vintage": "Jul-2024",
+      "report": "IMF Country Report No. 24/253",
+      "publicationDate": "2024-07",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1ethea2024001-print-pdf.pdf",
+      "pages": [
+        41
+      ],
+      "sha256": "967de11b9006d9e18a9decfe055a97d546b2d2b697630bf7b96076f64f9f3240",
+      "actualYears": [
+        2021,
+        2022,
+        2023
+      ],
+      "forecastYears": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Se conservan las columnas vigentes de la tabla."
+    },
+    {
+      "vintage": "Nov-2024",
+      "report": "IMF Country Report No. 24/318",
+      "publicationDate": "2024-11",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1ethea2024002-print-pdf.pdf",
+      "pages": [
+        27
+      ],
+      "sha256": "1a3fa4ee5fea2f16753fb9b52c33ae7a23ac6dd069f92824ed426b7c0da8ca05",
+      "actualYears": [
+        2021,
+        2022,
+        2023
+      ],
+      "forecastYears": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Ene-2025",
+      "report": "IMF Country Report No. 25/27",
+      "publicationDate": "2025-01",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1ethea2025001-print-pdf.pdf",
+      "pages": [
+        31
+      ],
+      "sha256": "09c1b5683cd8e80e8ddc46b5d95e62b479c3bd6f58ebcc269068adc2f857e05a",
+      "actualYears": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Se conservan las columnas vigentes de la tabla."
+    },
+    {
+      "vintage": "Jul-2025",
+      "report": "IMF Country Report No. 25/188",
+      "publicationDate": "2025-07",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1ethea2025002-source-pdf.pdf",
+      "pages": [
+        40
+      ],
+      "sha256": "257e3e16b05d17cc699c9d92d71968cc0fc012e86949b9400a7d7c3c00c0f0f1",
+      "actualYears": [
+        2022,
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes de la tabla."
+    },
+    {
+      "vintage": "Ene-2026",
+      "report": "IMF Country Report No. 26/20",
+      "publicationDate": "2026-01",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ethea2026001-source-pdf.pdf",
+      "pages": [
+        34
+      ],
+      "sha256": "5286b63caadd1a4b533abc727545275ade32f02a89d94b59c40bc38e35fd5edb",
+      "actualYears": [
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Jul-2026",
+      "report": "IMF Country Report No. 26/174",
+      "publicationDate": "2026-07",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ethea2026002.pdf",
+      "pages": [
+        33
+      ],
+      "sha256": "b28be8cb25ae43c306deb454243adc979e9a3924250d4ccb667cd69ecb858d65",
+      "actualYears": [
+        2024,
+        2025
+      ],
+      "forecastYears": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    }
+  ]
+}

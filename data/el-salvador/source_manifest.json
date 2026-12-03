@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 2,
+  "canonicalData": "forecasts.json",
+  "table": "Tabla 1 de los informes de país. La edición de octubre de 2026 usa los indicadores del comunicado del Directorio.",
+  "sources": [
+    {
+      "vintage": "Mar-2025",
+      "report": "IMF Country Report No. 25/58",
+      "publicationDate": "2025-03",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1slvea2025001-print-pdf.pdf",
+      "pages": [
+        38
+      ],
+      "sha256": "5931df9adbfc28605e3cf8f7a633ad94d2cfb070f821594a309664009266bbd2",
+      "actualYears": [
+        2022,
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes de la tabla."
+    },
+    {
+      "vintage": "Jul-2025",
+      "report": "IMF Country Report No. 25/190",
+      "publicationDate": "2025-07",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1slvea2025004-source-pdf.pdf",
+      "pages": [
+        42
+      ],
+      "sha256": "a2f1693aaa44915aaaef81445bc9d1153d7aeb201d8a1bd195041cc048ff5df6",
+      "actualYears": [
+        2022,
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes de la tabla."
+    },
+    {
+      "vintage": "Oct-2026",
+      "report": "IMF Country Report No. 26/258 · comunicado 26/316",
+      "publicationDate": "2026-10",
+      "url": "https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-under-the-eff",
+      "section": "Indicadores económicos seleccionados",
+      "actualYears": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "forecastYears": [
+        2026,
+        2027
+      ],
+      "columnNote": "Indicadores publicados por el FMI en el comunicado de la segunda y tercera revisión, con proyecciones para 2026 y 2027."
+    }
+  ],
+  "supplementarySources": [
+    {
+      "report": "IMF Country Report No. 26/258",
+      "publicationDate": "2026-10",
+      "url": "https://www.elibrary.imf.org/view/journals/002/2026/258/002.2026.issue-258-en.xml",
+      "columnNote": "Ficha del informe de la segunda y tercera revisión."
+    }
+  ]
+}

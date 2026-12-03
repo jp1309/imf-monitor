@@ -1,0 +1,285 @@
+{
+  "methodology": "El histórico usa la cifra observada, preliminar o estimada más reciente de las ediciones seleccionadas. Cada pronóstico conserva las columnas vigentes de su edición.",
+  "variables": {
+    "PIB real": {
+      "label": "PIB real",
+      "unit": "% de variación anual",
+      "decimals": 1
+    },
+    "Inflación promedio": {
+      "label": "Inflación promedio",
+      "unit": "% de variación anual",
+      "decimals": 1
+    },
+    "Cuenta corriente": {
+      "label": "Cuenta corriente",
+      "unit": "% del PIB",
+      "decimals": 1
+    },
+    "Balance fiscal global": {
+      "label": "Balance fiscal global",
+      "unit": "% del PIB",
+      "decimals": 1
+    },
+    "Deuda pública": {
+      "label": "Deuda pública",
+      "unit": "% del PIB",
+      "decimals": 1
+    },
+    "Reservas internacionales brutas": {
+      "label": "Reservas internacionales brutas",
+      "unit": "millones de USD",
+      "decimals": 0
+    }
+  },
+  "reports": {
+    "Ene-2025": {
+      "PIB real": [
+        9.2,
+        8.5,
+        6.0,
+        5.4,
+        5.1,
+        5.3,
+        5.5,
+        5.4
+      ],
+      "Inflación promedio": [
+        9.3,
+        19.9,
+        17.7,
+        8.9,
+        7.3,
+        7.0,
+        7.0,
+        7.0
+      ],
+      "Cuenta corriente": [
+        -4.9,
+        -6.2,
+        -5.1,
+        -2.8,
+        -2.4,
+        -2.8,
+        -3.3,
+        -3.9
+      ],
+      "Balance fiscal global": [
+        -2.0,
+        -2.2,
+        -1.8,
+        -2.4,
+        -2.3,
+        -2.3,
+        -2.1,
+        -2.1
+      ],
+      "Deuda pública": [
+        21.6,
+        23.9,
+        20.4,
+        20.9,
+        21.1,
+        21.5,
+        21.0,
+        20.4
+      ],
+      "Reservas internacionales brutas": [
+        4565.0,
+        5421.0,
+        6757.0,
+        8278.0,
+        9844.0,
+        11179.0,
+        12330.0,
+        13284.0
+      ]
+    },
+    "Jul-2025": {
+      "PIB real": [
+        8.5,
+        6.5,
+        5.3,
+        5.3,
+        5.4,
+        5.4,
+        5.4,
+        5.4
+      ],
+      "Inflación promedio": [
+        19.9,
+        17.7,
+        8.8,
+        7.1,
+        7.0,
+        7.0,
+        7.0,
+        7.0
+      ],
+      "Cuenta corriente": [
+        -6.2,
+        -3.9,
+        -3.2,
+        -2.4,
+        -2.8,
+        -3.2,
+        -3.6,
+        -4.2
+      ],
+      "Balance fiscal global": [
+        -2.2,
+        -1.7,
+        -2.7,
+        -2.3,
+        -2.2,
+        -2.1,
+        -2.3,
+        -2.0
+      ],
+      "Deuda pública": [
+        23.2,
+        22.5,
+        23.2,
+        23.5,
+        23.7,
+        23.4,
+        22.8,
+        22.2
+      ],
+      "Reservas internacionales brutas": [
+        5421.0,
+        6732.0,
+        8370.0,
+        9826.0,
+        11204.0,
+        12453.0,
+        13651.0,
+        14462.0
+      ]
+    },
+    "Ene-2026": {
+      "PIB real": [
+        8.5,
+        6.1,
+        5.6,
+        5.3,
+        5.5,
+        5.5,
+        5.5,
+        5.5
+      ],
+      "Inflación promedio": [
+        19.9,
+        17.7,
+        7.7,
+        4.4,
+        6.4,
+        7.0,
+        7.0,
+        7.0
+      ],
+      "Cuenta corriente": [
+        -5.3,
+        -4.2,
+        -3.6,
+        -2.2,
+        -2.6,
+        -2.8,
+        -3.3,
+        -3.7
+      ],
+      "Balance fiscal global": [
+        -1.6,
+        -2.1,
+        -2.4,
+        -2.8,
+        -2.1,
+        -2.0,
+        -2.1,
+        -1.9
+      ],
+      "Deuda pública": [
+        18.1,
+        20.9,
+        18.1,
+        20.5,
+        20.9,
+        20.4,
+        20.2,
+        19.6
+      ],
+      "Reservas internacionales brutas": [
+        5421.0,
+        6732.0,
+        8291.0,
+        9880.0,
+        11368.0,
+        12656.0,
+        13786.0,
+        14317.0
+      ]
+    },
+    "Sep-2026": {
+      "PIB real": [
+        6.1,
+        5.7,
+        5.6,
+        5.5,
+        5.5,
+        5.5,
+        5.5,
+        5.5
+      ],
+      "Inflación promedio": [
+        17.7,
+        7.4,
+        3.5,
+        6.4,
+        7.0,
+        7.0,
+        7.0,
+        7.0
+      ],
+      "Cuenta corriente": [
+        -4.2,
+        -3.7,
+        -1.9,
+        -1.4,
+        -1.2,
+        -1.1,
+        -1.4,
+        -1.9
+      ],
+      "Balance fiscal global": [
+        -2.1,
+        -2.6,
+        -2.8,
+        -2.8,
+        -2.2,
+        -2.3,
+        -2.0,
+        -1.8
+      ],
+      "Deuda pública": [
+        24.0,
+        17.8,
+        19.1,
+        20.0,
+        19.7,
+        19.7,
+        19.4,
+        18.9
+      ],
+      "Reservas internacionales brutas": [
+        6694.0,
+        8290.0,
+        10098.0,
+        11750.0,
+        13365.0,
+        14908.0,
+        16149.0,
+        17277.0
+      ]
+    }
+  }
+}

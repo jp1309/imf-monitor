@@ -29,6 +29,7 @@ def build_dataset(country: str, table: dict, manifest: dict) -> dict:
         if not forecast or years != sorted(set(years)) or set(rows) != set(variables):
             raise ValueError(f"{name}: años o variables inválidos.")
 
+        locator = {"page": source["pages"][0]} if source.get("pages") else {"indicator": source["section"]}
         data = {}
         for key, values in rows.items():
             if len(values) != len(years):
@@ -36,7 +37,7 @@ def build_dataset(country: str, table: dict, manifest: dict) -> dict:
             by_year = dict(zip(years, values))
             for year in historical:
                 actual[key][str(year)] = by_year[year]
-                references[key][str(year)] = {"source": name, "page": source["pages"][0]}
+                references[key][str(year)] = {"source": name, **locator}
             data[key] = {str(year): by_year[year] for year in forecast}
 
         vintages[name] = {

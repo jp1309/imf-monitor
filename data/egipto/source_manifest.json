@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "canonicalData": "forecasts.json",
+  "table": "Tabla 1 de los informes de país.",
+  "sources": [
+    {
+      "vintage": "Ene-2023",
+      "report": "IMF Country Report No. 23/2",
+      "publicationDate": "2023-01",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1egyea2023001.pdf",
+      "pages": [
+        27
+      ],
+      "sha256": "b57d945a0566323ca0050b2cecc099843fec04bfb42909cf4245e3e6f8ad4c9c",
+      "actualYears": [
+        2020,
+        2021,
+        2022
+      ],
+      "forecastYears": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "columnNote": "Se conservan las columnas vigentes de la tabla."
+    },
+    {
+      "vintage": "Abr-2024",
+      "report": "IMF Country Report No. 24/98",
+      "publicationDate": "2024-04",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1egyea2024001.pdf",
+      "pages": [
+        30
+      ],
+      "sha256": "db7ead065815f8c8dc6bb9627b529f2af69a7de9fc494f58c61b82fc06e08f30",
+      "actualYears": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "forecastYears": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Ago-2024",
+      "report": "IMF Country Report No. 24/274",
+      "publicationDate": "2024-08",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1egyea2024002-print-pdf.pdf",
+      "pages": [
+        31
+      ],
+      "sha256": "cba91483800cc3485104426c374d1f7c9321d7b25113f13d6a384bda3990d02b",
+      "actualYears": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "forecastYears": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Jul-2025",
+      "report": "IMF Country Report No. 25/186",
+      "publicationDate": "2025-07",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1egyea2025001-source-pdf.pdf",
+      "pages": [
+        50
+      ],
+      "sha256": "513eb40b0e7fb4c8384d2429c22b591c9babd0740d24f5874128cd977657b8b1",
+      "actualYears": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    },
+    {
+      "vintage": "Mar-2026",
+      "report": "IMF Country Report No. 26/69",
+      "publicationDate": "2026-03",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1egyea2026001.pdf",
+      "pages": [
+        34
+      ],
+      "sha256": "b4abf9cb81f29df3fb1a77cf0c635b1178812b8e55ddf7da76902bd6c3befd91",
+      "actualYears": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "forecastYears": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031
+      ],
+      "columnNote": "Se conservan las columnas vigentes de la tabla."
+    },
+    {
+      "vintage": "Ago-2026",
+      "report": "IMF Country Report No. 26/224",
+      "publicationDate": "2026-08",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1egyea2026002.pdf",
+      "pages": [
+        45
+      ],
+      "sha256": "57ebcbe0c0eb19ffe6142a37bc9d9710966a75e0de4f103b45f72c593d89b421",
+      "actualYears": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "forecastYears": [
+        2027,
+        2028,
+        2029,
+        2030,
+        2031
+      ],
+      "columnNote": "Se conservan las columnas vigentes y se omiten las de programas o revisiones anteriores."
+    }
+  ]
+}
