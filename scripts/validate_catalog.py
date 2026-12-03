@@ -9,6 +9,8 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from build_country import build_dataset
+
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSET_SIGNATURES = {
@@ -48,11 +50,18 @@ def validate_series(series: dict) -> None:
 def validate_country(root: Path, country: dict) -> None:
     identifier = country["id"]
     check(IDENTIFIER.fullmatch(identifier) is not None, "Identificador de país inválido.")
-    check(urlsplit(country["repository"]).scheme == "https", "Repositorio de origen sin HTTPS.")
-    check(re.fullmatch(r"[0-9a-f]{40}", country["revision"]) is not None, "Commit de origen inválido.")
+    repository = country.get("repository", "")
+    revision = country.get("revision", "")
+    if repository or revision:
+        check(urlsplit(repository).scheme == "https", "Repositorio de origen sin HTTPS.")
+        check(re.fullmatch(r"[0-9a-f]{40}", revision) is not None, "Commit de origen inválido.")
     folder = root / "data" / identifier
     dataset = read_json(folder / "forecasts.json")
     manifest = read_json(folder / "source_manifest.json")
+    transcription = folder / "table1.json"
+    if transcription.is_file():
+        check(dataset == build_dataset(country["label"], read_json(transcription), manifest),
+              "forecasts.json difiere de la transcripción de origen.")
     meta = dataset["meta"]
     check(meta["country"] == country["label"], "El país del catálogo y el de los datos difieren.")
     variables = dataset["actual"]
@@ -86,6 +95,7 @@ def validate_country(root: Path, country: dict) -> None:
         if source.get("url"):
             check(urlsplit(source["url"]).scheme == "https", "Enlace de fuente sin HTTPS.")
         else:
+            check(bool(repository and revision), "La fuente necesita URL oficial o repositorio de origen.")
             path = Path(source["file"])
             check(not path.is_absolute() and ".." not in path.parts, "Ruta de fuente inválida.")
 

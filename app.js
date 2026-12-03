@@ -463,7 +463,9 @@ function historicalSource(year) {
 function renderSources() {
   const fragment = document.createDocumentFragment();
   const { country } = state;
-  const archive = `${country.repository}/blob/${country.revision}/`;
+  const archive = country.repository && country.revision
+    ? `${country.repository}/blob/${country.revision}/`
+    : undefined;
   const { sources, supplementarySources = [] } = state.data.manifest;
   [...sources, ...supplementarySources].forEach((source) => {
     const link = document.createElement("a");

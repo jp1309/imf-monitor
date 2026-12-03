@@ -1,0 +1,95 @@
+{
+  "methodology": "El histórico toma la cifra observada, preliminar o estimada más reciente en los informes seleccionados. Cada edición conserva las columnas de proyección vigentes de su Tabla 1. El mes identifica la publicación del informe. Algunas proyecciones corresponden a años ya cerrados.",
+  "variables": {
+    "PIB real": {"label": "PIB real", "unit": "% de variación anual", "decimals": 1},
+    "PIB real no petrolero": {"label": "PIB real no petrolero", "unit": "% de variación anual", "decimals": 1},
+    "Inflación promedio": {"label": "Inflación promedio", "unit": "% de variación anual", "decimals": 1},
+    "Cuenta corriente": {"label": "Cuenta corriente", "unit": "% del PIB", "decimals": 1, "note": "Incluye transferencias oficiales."},
+    "Balance fiscal global": {"label": "Balance fiscal global", "unit": "% del PIB no petrolero", "decimals": 1, "note": "Incluye donaciones y sigue el criterio de compromisos."},
+    "Deuda pública": {"label": "Deuda pública", "unit": "% del PIB", "decimals": 1, "note": "Deuda del gobierno central, incluida la deuda garantizada por el gobierno."},
+    "Precio del petróleo de Chad": {"label": "Precio del petróleo de Chad", "unit": "USD/barril", "decimals": 1},
+    "PIB nominal": {"label": "PIB nominal", "unit": "miles de millones de XAF", "decimals": 0}
+  },
+  "reports": {
+    "Jul-2019": {
+      "PIB real": [-2.4, 2.4, 2.4, 5.5, 4.8, 5.3, 4.1],
+      "PIB real no petrolero": [-0.5, 0.5, 2.0, 3.0, 4.0, 4.0, 4.0],
+      "Inflación promedio": [-0.9, 4.0, 3.0, 3.0, 3.0, 3.0, 3.0],
+      "Cuenta corriente": [-6.6, -3.4, -6.5, -5.9, -6.4, -6.3, -5.9],
+      "Balance fiscal global": [-0.9, 1.9, 0.0, 2.3, 2.5, 3.6, 4.6],
+      "Deuda pública": [49.7, 48.2, 43.8, 39.0, 34.9, 31.2, 28.1],
+      "Precio del petróleo de Chad": [49.4, 65.1, 58.8, 58.5, 56.8, 56.4, 56.6],
+      "PIB nominal": [5855, 6136, 6446, 6997, 7552, 8181, 8659]
+    },
+    "Dic-2019": {
+      "PIB real": [-2.4, 2.4, 3.0, 3.9, 5.8, 5.4, 4.0],
+      "PIB real no petrolero": [-0.5, 0.5, 2.0, 3.0, 4.0, 4.0, 3.9],
+      "Inflación promedio": [-0.9, 4.0, 1.0, 3.1, 3.0, 3.0, 3.0],
+      "Cuenta corriente": [-6.6, -3.4, -6.2, -6.2, -6.6, -7.1, -6.3],
+      "Balance fiscal global": [-0.9, 1.9, -0.1, 3.0, 2.5, 3.0, 4.3],
+      "Deuda pública": [49.8, 48.3, 44.4, 39.7, 35.1, 30.9, 27.6],
+      "Precio del petróleo de Chad": [49.4, 65.1, 61.4, 57.5, 54.0, 53.3, 53.4],
+      "PIB nominal": [5855, 6136, 6443, 6880, 7502, 8131, 8602]
+    },
+    "Abr-2020": {
+      "PIB real": [-2.4, 2.3, 3.0, -0.1, 6.1, 4.9, 4.0, 3.8],
+      "PIB real no petrolero": [-0.5, 0.3, 2.0, -0.7, 3.0, 3.4, 3.8, 4.1],
+      "Inflación promedio": [-0.9, 4.0, -1.0, 2.2, 2.9, 3.0, 3.0, 3.0],
+      "Cuenta corriente": [-7.1, -1.4, -4.9, -13.2, -10.4, -7.8, -7.9, -7.3],
+      "Balance fiscal global": [-0.9, 1.9, -0.8, -1.5, -3.4, -1.2, 0.7, -0.1],
+      "Deuda pública": [49.8, 48.4, 44.2, 47.7, 47.1, 45.5, 44.5, 43.6],
+      "Precio del petróleo de Chad": [49.4, 65.1, 61.0, 34.9, 37.5, 39.7, 42.1, 44.1],
+      "PIB nominal": [5855, 6127, 6406, 6062, 6584, 7154, 7659, 8192]
+    },
+    "Ago-2020": {
+      "PIB real": [-2.4, 2.3, 3.0, -0.8, 6.1, 4.9, 4.0, 3.8],
+      "PIB real no petrolero": [-0.5, 0.3, 2.0, -1.5, 3.1, 3.4, 3.8, 4.1],
+      "Inflación promedio": [-0.9, 4.0, -1.0, 2.8, 3.0, 3.1, 3.0, 3.0],
+      "Cuenta corriente": [-7.1, -1.4, -4.9, -14.0, -11.6, -9.5, -9.4, -9.1],
+      "Balance fiscal global": [-0.9, 1.9, -0.8, -1.9, -3.8, -1.3, 1.0, 0.4],
+      "Deuda pública": [50.3, 49.1, 44.3, 49.1, 49.4, 48.9, 47.8, 47.3],
+      "Precio del petróleo de Chad": [49.4, 65.1, 61.0, 35.0, 36.1, 38.6, 41.6, 44.0],
+      "PIB nominal": [5855, 6127, 6406, 6060, 6570, 7129, 7668, 8222]
+    },
+    "Dic-2021": {
+      "PIB real": [3.0, -1.6, 0.6, 2.2, 3.1, 3.6, 3.8],
+      "PIB real no petrolero": [2.0, -1.6, 0.2, 2.1, 3.3, 3.9, 3.9],
+      "Inflación promedio": [-1.0, 4.5, 1.1, 2.8, 2.8, 2.9, 3.0],
+      "Cuenta corriente": [-4.8, -8.4, -6.5, -5.8, -7.3, -7.9, -6.3],
+      "Balance fiscal global": [-0.8, 1.9, -3.4, 0.8, 0.2, 0.0, 0.8],
+      "Deuda pública": [53.0, 51.5, 48.2, 49.7, 48.0, 46.9, 45.4],
+      "Precio del petróleo de Chad": [61.0, 40.3, 58.7, 55.2, 53.1, 52.0, 51.4],
+      "PIB nominal": [6406, 6170, 6593, 6826, 7163, 7580, 8055]
+    },
+    "Ene-2023": {
+      "PIB real": [-2.1, -1.1, 2.5, 3.5, 3.7, 3.4, 3.8],
+      "PIB real no petrolero": [-1.7, 0.2, 1.8, 3.1, 4.1, 3.8, 4.3],
+      "Inflación promedio": [4.5, -0.8, 5.3, 3.4, 3.0, 3.0, 3.0],
+      "Cuenta corriente": [-7.3, -4.5, 2.8, -1.4, -4.9, -4.4, -4.8],
+      "Balance fiscal global": [1.9, -2.4, 6.3, 8.6, 5.3, 4.9, 7.0],
+      "Deuda pública": [54.1, 55.9, 50.4, 43.7, 40.1, 36.4, 33.0],
+      "Precio del petróleo de Chad": [41.3, 68.6, 97.5, 85.6, 80.4, 76.6, 73.8],
+      "PIB nominal": [6183, 6540, 7391, 7655, 8027, 8428, 8906]
+    },
+    "Dic-2024": {
+      "PIB real": [4.1, 4.8, 3.2, 3.4, 4.5, 3.8, 4.3, 3.7],
+      "PIB real no petrolero": [4.1, 4.5, 3.7, 4.2, 4.3, 4.2, 4.3, 4.3],
+      "Inflación promedio": [5.8, 4.1, 8.7, 4.4, 3.5, 3.0, 3.0, 3.0],
+      "Cuenta corriente": [4.8, -0.7, -1.3, -4.2, -4.0, -2.9, -2.6, -2.8],
+      "Balance fiscal global": [4.6, -1.8, -0.1, -1.1, -2.6, -1.9, -1.8, -1.7],
+      "Deuda pública": [31.5, 30.3, 29.5, 29.5, 30.4, 30.8, 31.5, 32.6],
+      "Precio del petróleo de Chad": [98.0, 77.8, 79.7, 71.7, 69.2, 67.6, 66.7, 66.1],
+      "PIB nominal": [11121, 11669, 12572, 13431, 14293, 15139, 16076, 17082]
+    },
+    "Ago-2025": {
+      "PIB real": [5.0, 3.5, 3.3, 3.6, 3.3, 3.7, 4.0, 4.1],
+      "PIB real no petrolero": [4.3, 4.6, 4.2, 3.5, 3.5, 3.8, 4.2, 4.4],
+      "Inflación promedio": [2.3, 5.1, 4.0, 3.6, 3.1, 3.0, 3.0, 3.0],
+      "Cuenta corriente": [1.6, 1.0, -2.5, -3.5, -3.2, -3.2, -3.2, -3.4],
+      "Balance fiscal global": [-1.8, -2.5, -1.5, -2.9, -2.6, -1.3, -0.9, -0.6],
+      "Deuda pública": [32.3, 32.8, 33.0, 34.2, 34.7, 33.3, 32.0, 31.3],
+      "Precio del petróleo de Chad": [77.8, 78.2, 65.3, 60.6, 60.7, 61.7, 62.6, 63.4],
+      "PIB nominal": [11303, 12025, 12452, 13089, 13788, 14576, 15452, 16383]
+    }
+  }
+}

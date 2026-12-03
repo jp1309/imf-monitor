@@ -15,7 +15,8 @@
       "revision": "65b15ce5733e4515b6b4b0c79707fb6a1f492f16",
       "indicators": {
         "pib-real": "Real GDP (%)",
-        "cuenta-corriente": "Cuenta Corriente (% PIB)"
+        "cuenta-corriente": "Cuenta Corriente (% PIB)",
+        "inflacion-promedio": "Inflación promedio (%)"
       },
       "note": "El balance fiscal corresponde al sector público no financiero. La inflación mide la variación del IPC promedio anual.",
       "imports": {
@@ -42,6 +43,18 @@
         "series.png": "charts/IMF_Argentina_Real_vs_Pronosticos.png",
         "errores.png": "charts/IMF_Argentina_Error_Pronostico.png"
       }
+    },
+    {
+      "id": "chad",
+      "label": "Chad",
+      "locale": "es",
+      "indicators": {
+        "pib-real": "PIB real",
+        "cuenta-corriente": "Cuenta corriente",
+        "inflacion-promedio": "Inflación promedio"
+      },
+      "note": "El saldo fiscal incluye donaciones y se expresa en porcentaje del PIB no petrolero. El PIB nominal se publica en francos CFA de África Central (XAF). Los informes incorporan revisiones de las cuentas nacionales.",
+      "imports": {}
     }
   ]
 }

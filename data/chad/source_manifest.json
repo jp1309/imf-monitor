@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 2,
+  "canonicalData": "forecasts.json",
+  "table": "Tabla 1 de los informes de Chad (Selected Economic and Financial Indicators).",
+  "sources": [
+    {
+      "vintage": "Jul-2019",
+      "report": "IMF Country Report No. 19/258",
+      "publicationDate": "2019-07",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2019/1tcdea2019002.pdf",
+      "pages": [
+        35
+      ],
+      "sha256": "16ba8e7a8317d828b114f3c3c8c2c31c5a8fd31837d7cd48f5b905f809b6b615",
+      "actualYears": [
+        2017
+      ],
+      "forecastYears": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "columnNote": "Cuarta revisión y Artículo IV. Se usa la columna vigente de cada año. El informe rotula 2018 como proyección."
+    },
+    {
+      "vintage": "Dic-2019",
+      "report": "IMF Country Report No. 19/399",
+      "publicationDate": "2019-12",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2019/1tcdea2019004.pdf",
+      "pages": [
+        26
+      ],
+      "sha256": "e69a86d2bdd9b51ac3375dbc73f39ed886d874d4e8c4745b625636632bb4f605",
+      "actualYears": [
+        2017,
+        2018
+      ],
+      "forecastYears": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "columnNote": "Quinta revisión. Se descartan las columnas comparativas de la cuarta revisión."
+    },
+    {
+      "vintage": "Abr-2020",
+      "report": "IMF Country Report No. 20/134",
+      "publicationDate": "2020-04",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2020/english/1tcdea2020001.pdf",
+      "pages": [
+        17
+      ],
+      "sha256": "5e56af54b7e2f3dfeda8645d299d3dac7027382e9d60945e2e28e00aa181225a",
+      "actualYears": [
+        2017,
+        2018,
+        2019
+      ],
+      "forecastYears": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "columnNote": "Primera solicitud de financiamiento rápido. Se descartan las columnas de la quinta revisión."
+    },
+    {
+      "vintage": "Ago-2020",
+      "report": "IMF Country Report No. 20/231",
+      "publicationDate": "2020-08",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2020/english/1tcdea2020002.pdf",
+      "pages": [
+        16
+      ],
+      "sha256": "aaaec229e25a0bee92d1cb830a6b83a86ed72bcf2c7df754c19c92abdc4c0e6a",
+      "actualYears": [
+        2017,
+        2018,
+        2019
+      ],
+      "forecastYears": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "columnNote": "Segunda solicitud de financiamiento rápido. Se usa la proyección corriente en vez de la quinta revisión o RCF-1."
+    },
+    {
+      "vintage": "Dic-2021",
+      "report": "IMF Country Report No. 21/267",
+      "publicationDate": "2021-12",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2021/english/1tcdea2021001.pdf",
+      "pages": [
+        39
+      ],
+      "sha256": "505f75425026ef43b52f6803afb6480fcc45b384928ff6adf1c92e82a7cd1c7c",
+      "actualYears": [
+        2019,
+        2020
+      ],
+      "forecastYears": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "columnNote": "Solicitud de un acuerdo nuevo de tres años. 2019 es preliminar y 2020 es estimado."
+    },
+    {
+      "vintage": "Ene-2023",
+      "report": "IMF Country Report No. 23/7",
+      "publicationDate": "2023-01",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1tcdea2023001.pdf",
+      "pages": [
+        28
+      ],
+      "sha256": "7d059aaf941c5027b72a70039feb821a461f35e5398d6b449458f40cd0c229ae",
+      "actualYears": [
+        2020,
+        2021
+      ],
+      "forecastYears": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "columnNote": "Primera y segunda revisiones. Se mantiene 2022 como proyección de acuerdo con su encabezado."
+    },
+    {
+      "vintage": "Dic-2024",
+      "report": "IMF Country Report No. 24/335",
+      "publicationDate": "2024-12",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1tcdea2024001-print-pdf.pdf",
+      "pages": [
+        33
+      ],
+      "sha256": "8a8ef3b89224e8ab084dec0027cd4a83ea95f44a62aa03a271c0547353affab5",
+      "actualYears": [
+        2022,
+        2023
+      ],
+      "forecastYears": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029
+      ],
+      "columnNote": "Consulta del Artículo IV. Se usan las proyecciones de 2024 a 2029 y las dos columnas históricas."
+    },
+    {
+      "vintage": "Ago-2025",
+      "report": "IMF Country Report No. 25/236",
+      "publicationDate": "2025-08",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1tcdea2025001-source-pdf.pdf",
+      "pages": [
+        34
+      ],
+      "sha256": "d5349dabb874c9c495884d241028eebc10100eb411268dae945912848c83a7e7",
+      "actualYears": [
+        2023,
+        2024
+      ],
+      "forecastYears": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "columnNote": "Solicitud de un acuerdo de cuatro años. 2023 es observado, 2024 es preliminar y 2025 a 2030 son proyecciones."
+    }
+  ]
+}
