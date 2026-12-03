@@ -349,15 +349,6 @@ function renderChart(actualSeries, years) {
       borderColor: "rgba(63, 82, 100, 0.72)",
       borderWidth: 1,
       borderDash: [4, 4],
-      label: {
-        display: true,
-        content: `Último histórico/estimado (${actualYear})`,
-        position: "start",
-        backgroundColor: "rgba(11, 37, 58, 0.9)",
-        color: "#ffffff",
-        font: { size: 10, weight: "600" },
-        padding: 5,
-      },
     };
   }
 
