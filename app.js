@@ -88,7 +88,7 @@ function renderCountryButtons() {
     button.dataset.country = country.id;
     button.setAttribute("aria-controls", "dashboard");
     button.setAttribute("aria-pressed", "false");
-    button.textContent = country.label;
+    button.textContent = country.shortLabel ?? country.label;
     button.addEventListener("click", () => {
       const isCurrent = state.country?.id === country.id;
       if (isCurrent && !elements.dashboard.inert) return;

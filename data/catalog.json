@@ -117,6 +117,7 @@
     {
       "id": "republica-democratica-del-congo",
       "label": "República Democrática del Congo",
+      "shortLabel": "DR Congo",
       "locale": "es",
       "indicators": {
         "pib-real": "PIB real",
@@ -142,6 +143,7 @@
     {
       "id": "papua-nueva-guinea",
       "label": "Papúa Nueva Guinea",
+      "shortLabel": "Papua NG",
       "locale": "es",
       "indicators": {
         "pib-real": "PIB real",
