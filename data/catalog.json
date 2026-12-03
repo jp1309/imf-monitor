@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "defaultCountry": "ecuador",
+  "defaultIndicator": "pib-real",
+  "palette": {
+    "latest": "#c81e1e",
+    "previous": ["#a21caf", "#475569", "#0e7490", "#7c3aed", "#15803d", "#b45309", "#2563eb"]
+  },
+  "countries": [
+    {
+      "id": "ecuador",
+      "label": "Ecuador",
+      "locale": "es-EC",
+      "repository": "https://github.com/jp1309/imf",
+      "revision": "65b15ce5733e4515b6b4b0c79707fb6a1f492f16",
+      "indicators": {
+        "pib-real": "Real GDP (%)",
+        "cuenta-corriente": "Cuenta Corriente (% PIB)"
+      },
+      "note": "El balance fiscal corresponde al sector público no financiero. La inflación mide la variación del IPC promedio anual.",
+      "imports": {
+        "informe.pdf": "IMF_Ecuador_Vintages.pdf",
+        "datos.xlsx": "data/IMF_Ecuador_Real_vs_Pronosticos.xlsx",
+        "series.png": "charts/IMF_Ecuador_Real_vs_Pronosticos.png",
+        "errores.png": "charts/IMF_Ecuador_Error_Pronostico.png"
+      }
+    },
+    {
+      "id": "argentina",
+      "label": "Argentina",
+      "locale": "es-AR",
+      "repository": "https://github.com/jp1309/imf-argentina",
+      "revision": "10eb54a181a2da833e967056d92ae0a361e0e43a",
+      "indicators": {
+        "pib-real": "PIB real",
+        "cuenta-corriente": "Cuenta corriente"
+      },
+      "note": "El balance y la deuda corresponden al gobierno federal. La inflación mide la variación del IPC a fin de año.",
+      "imports": {
+        "informe.pdf": "IMF_Argentina_Vintages.pdf",
+        "datos.xlsx": "data/IMF_Argentina_Real_vs_Pronosticos.xlsx",
+        "series.png": "charts/IMF_Argentina_Real_vs_Pronosticos.png",
+        "errores.png": "charts/IMF_Argentina_Error_Pronostico.png"
+      }
+    }
+  ]
+}
