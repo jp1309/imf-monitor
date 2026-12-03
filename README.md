@@ -1,30 +1,38 @@
 # Monitor de pronósticos del FMI
 
-[Abrir el visor](https://jp1309.github.io/imf-monitor/)
+Visor de las proyecciones macroeconómicas del FMI y su comparación con la historia revisada de cada país.
 
-Una sola página para consultar la historia revisada y comparar las ediciones de pronósticos del FMI de [Ecuador](https://jp1309.github.io/imf-monitor/?pais=ecuador) y [Argentina](https://jp1309.github.io/imf-monitor/?pais=argentina).
+**[Abrir el visor](https://jp1309.github.io/imf-monitor/)** · [Ecuador](https://jp1309.github.io/imf-monitor/?pais=ecuador) · [Argentina](https://jp1309.github.io/imf-monitor/?pais=argentina)
 
-El selector de país actualiza el gráfico, la tabla, los informes y las descargas. PIB real y cuenta corriente conservan la selección al cambiar de país. Las demás series usan sus nombres, unidades y definiciones locales. El enlace compartido conserva el país, el indicador y las ediciones visibles. El informe más reciente se destaca en rojo y cada línea empieza en su primer año proyectado.
+Cada línea comienza en el primer año proyectado de su edición. El enlace compartido conserva el país, el indicador y las ediciones visibles. La tabla del visor se puede exportar a CSV y el gráfico a PNG.
 
 ## Datos y procedencia
 
-- [Catálogo](data/catalog.json). Declara los países, los indicadores equivalentes y la paleta común.
-- [Ecuador](data/ecuador) y [Argentina](data/argentina). Cada carpeta contiene la base original `forecasts.json`, su manifiesto de fuentes y las descargas públicas del país.
-- Los repositorios de [Ecuador](https://github.com/jp1309/imf) y [Argentina](https://github.com/jp1309/imf-argentina) conservan la preparación de datos y los informes de origen. El catálogo registra el commit exacto del que se importó cada país.
+El [catálogo](data/catalog.json) registra los países, las equivalencias entre indicadores, la paleta compartida y el commit de origen de cada importación. Cada carpeta de `data/<país>/` contiene `forecasts.json`, con el histórico revisado y las proyecciones por edición, y `source_manifest.json`, con las referencias a los informes. También puede incluir el PDF de análisis, el Excel y los gráficos publicados.
 
-## Actualizar o agregar un país
+Los repositorios de [Ecuador](https://github.com/jp1309/imf) y [Argentina](https://github.com/jp1309/imf-argentina) documentan cómo se preparan y validan las series. El monitor publica copias versionadas de esos datos. Los valores históricos incluyen estimaciones del FMI que pueden revisarse en informes posteriores.
 
-1. Registra el país en `data/catalog.json`. Usa un identificador corto en minúsculas y declara en `indicators` solo las equivalencias que deban conservarse al cambiar de país.
-2. Coloca la base y el manifiesto en `data/<país>/`. Incluye las descargas disponibles con los nombres declarados en el catálogo. Las descargas son opcionales.
-3. Si los archivos ya están versionados en un proyecto de país, impórtalos con `python scripts/import_country.py <país> <ruta-al-repositorio> [--ref <commit>]`. El importador copia los archivos desde Git y registra el commit en el catálogo.
-4. Ejecuta las comprobaciones, revisa el visor y publica los cambios en `main`. GitHub Actions valida el catálogo antes de desplegar.
+## Actualizar o incorporar un país
 
-```powershell
-python scripts/validate_catalog.py
-node --check app.js
-python -m http.server 8000
+Para actualizar un país existente, ejecuta el importador sobre un checkout de su repositorio de origen. El siguiente comando se ejecuta desde la raíz del monitor y usa el repositorio de Ecuador clonado en una carpeta hermana llamada `imf`.
+
+```sh
+python scripts/import_country.py ecuador ../imf
 ```
 
-Consulta [localhost:8000](http://localhost:8000/). El visor es estático y carga Chart.js y su extensión de anotaciones mediante versiones fijadas.
+El importador toma los archivos de `HEAD` y actualiza la referencia del catálogo. Usa `--ref` para elegir otro commit o referencia.
+
+Para incorporar un país, agrega una entrada al catálogo y coloca su base y manifiesto en `data/<país>/`. En `indicators` registra solo las equivalencias que permiten conservar la selección al cambiar de país. Si los datos y las descargas ya están versionados en otro repositorio, puedes usar el mismo importador.
+
+## Validación y publicación
+
+El visor usa HTML, CSS y JavaScript estáticos. Ejecuta las comprobaciones desde la raíz del repositorio.
+
+```sh
+python scripts/validate_catalog.py
+node --check app.js
+```
+
+El [workflow de GitHub Actions](.github/workflows/pages.yml) ejecuta ambas comprobaciones en cada cambio de `main`. Si pasan, publica el visor y los datos en GitHub Pages.
 
 El código se distribuye bajo la [licencia MIT](LICENSE). Los datos y los informes originales se atribuyen al Fondo Monetario Internacional.
