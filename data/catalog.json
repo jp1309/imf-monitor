@@ -38,8 +38,6 @@
       "id": "argentina",
       "label": "Argentina",
       "locale": "es-AR",
-      "repository": "https://github.com/jp1309/imf-argentina",
-      "revision": "10eb54a181a2da833e967056d92ae0a361e0e43a",
       "indicators": {
         "pib-real": "PIB real",
         "cuenta-corriente": "Cuenta corriente"
